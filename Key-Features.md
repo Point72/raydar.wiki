@@ -27,7 +27,7 @@ task_tracker.process(refs)
 
 This internal dataframe can be accessed via the `.get_df()` method.
 
-| task_id       | user_defined_metadata | attempt_number | name                      | ... | start_time_ms                   | end_time_ms                     | task_log_info                         | error_message |
+| task\_id       | user\_defined\_metadata | attempt\_number | name                      | ... | start\_time\_ms                   | end\_time\_ms                     | task\_log\_info                         | error\_message |
 | :------------ | :-------------------- | :------------- | :------------------------ | :-- | :------------------------------ | :------------------------------ | :------------------------------------ | :------------ |
 | `str`         | `f32`                 | `i64`          | `str`                     |     | `datetime[ms,America/New_York]` | `datetime[ms,America/New_York]` | `struct[6]`                           | `str`         |
 |               |                       |                |                           |     |                                 |                                 |                                       |               |
@@ -82,30 +82,30 @@ The data available to you includes much of what Ray's GCS tracks, and also allow
 
 Specifically, tracked fields include:
 
-- `task_id`
-- `user_defined_metadata`
-- `attempt_number`
-- `name`
-- `state`
-- `job_id`
-- `actor_id`
-- `type`
-- `func_or_class_name`
-- `parent_task_id`
-- `node_id`
-- `worker_id`
-- `error_type`
-- `language`
-- `required_resources`
-- `runtime_env_info`
-- `placement_group_id`
-- `events`
-- `profiling_data`
-- `creation_time_ms`
-- `start_time_ms`
-- `end_time_ms`
-- `task_log_info`
-- `error_message`
+*   `task_id`
+*   `user_defined_metadata`
+*   `attempt_number`
+*   `name`
+*   `state`
+*   `job_id`
+*   `actor_id`
+*   `type`
+*   `func_or_class_name`
+*   `parent_task_id`
+*   `node_id`
+*   `worker_id`
+*   `error_type`
+*   `language`
+*   `required_resources`
+*   `runtime_env_info`
+*   `placement_group_id`
+*   `events`
+*   `profiling_data`
+*   `creation_time_ms`
+*   `start_time_ms`
+*   `end_time_ms`
+*   `task_log_info`
+*   `error_message`
 
 ![Example](images/example_task_metadata.gif)
 

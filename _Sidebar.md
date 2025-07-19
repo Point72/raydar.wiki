@@ -6,15 +6,15 @@ Notes for editors:
 - Use only the filenames in this page (without the filepath and file extension)
 -->
 
-- [Home](Home)
+*   [Home](Home)
 
 **Get Started**
 
-- [Installation](Installation)
-- [Key features](Key-Features)
+*   [Installation](Installation)
+*   [Key features](Key-Features)
 
 **Developer Guide**
 
-- [Contributing](Contribute)
-- [Development Setup](Local-Development-Setup)
-- [Build from Source](Build-from-Source)
+*   [Contributing](Contribute)
+*   [Development Setup](Local-Development-Setup)
+*   [Build from Source](Build-from-Source)

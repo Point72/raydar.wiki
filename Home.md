@@ -4,7 +4,8 @@
 <br/>
 <br/>
 
-[![Build Status](https://github.com/Point72/raydar/actions/workflows/build.yml/badge.svg?branch=main&event=push)](https://github.com/Point72/raydar/actions/workflows/build.yml)
+[![Build Status](https://github.com/Point72/raydar/actions/workflows/build.yaml/badge.svg?branch=main\&event=push)](https://github.com/Point72/raydar/actions/workflows/build.yaml)
+[![codecov](https://codecov.io/gh/point72/raydar/branch/main/graph/badge.svg)](https://codecov.io/gh/point72/raydar)
 [![GitHub issues](https://img.shields.io/github/issues/point72/raydar.svg)](https://github.com/point72/raydar/issues)
 [![PyPI Version](https://img.shields.io/pypi/v/raydar.svg)](https://pypi.python.org/pypi/raydar)
 [![License](https://img.shields.io/pypi/l/raydar.svg)](https://github.com/Point72/raydar/blob/main/LICENSE)
@@ -19,9 +20,9 @@ Raydar, enables out-of-the-box live cluster metrics and user visualizations for 
 
 ## Features
 
-- Convenience wrappers for the tracking and persistence of ray GCS task metdata. Can scale beyond the existing ray dashboard / GCS task tracking limitations.
-- Serves a UI through [ray serve](https://docs.ray.io/en/latest/serve/index.html) for the vizualization of [perspective](https://github.com/finos/perspective) tables.
-- A python interface to create and update perspective tables from within ray tasks.
+*   Convenience wrappers for the tracking and persistence of ray GCS task metdata. Can scale beyond the existing ray dashboard / GCS task tracking limitations.
+*   Serves a UI through [ray serve](https://docs.ray.io/en/latest/serve/index.html) for the vizualization of [perspective](https://github.com/finos/perspective) tables.
+*   A python interface to create and update perspective tables from within ray tasks.
 
 [More information is available in our wiki](https://github.com/Point72/raydar/wiki)
 
@@ -102,11 +103,11 @@ def add_data_to_demo_table(i):
 
 ## FAQ
 
-- _Where is the perspective data stored?_
+*   *Where is the perspective data stored?*
 
 Currently, in memory. There are plans to integrate alternatives to this configuration, but currently the data is stored in machine memory on the ray head.
 
-- _How can I save and restore my perspective layouts?_
+*   *How can I save and restore my perspective layouts?*
 
 The `Save Layout` button saves a json file containing layout information. Dragging and dropping this file into the UI browser window restores that layout.
 
@@ -115,12 +116,13 @@ The `Save Layout` button saves a json file containing layout information. Draggi
 ## License
 
 This software is licensed under the Apache 2.0 license. See the [LICENSE](LICENSE) file for details.
+
 <!-- NOTE: top part of Home.md is README.md -->
 
 ## Community
 
-- [Contribute](Contribute) to `raydar` and help improve the project
+*   [Contribute](Contribute) to `raydar` and help improve the project
 
-> \[!TIP\]
+> \[!TIP]
 >
 > Find relevant docs with GitHub’s search function, use `repo:Point72/raydar type:wiki <search terms>` to search the documentation Wiki Pages.
